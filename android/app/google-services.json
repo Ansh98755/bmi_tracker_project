@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1024975123489",
+    "project_id": "bgmi-project-5792b",
+    "storage_bucket": "bgmi-project-5792b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1024975123489:android:3bc7e0b1e0e8ba99035f60",
+        "android_client_info": {
+          "package_name": "com.bmitracker.bmi_tracker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1024975123489-jg11pk3a0deigi004sediclgmfonsukj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bmitracker.bmi_tracker",
+            "certificate_hash": "f6bd27030fdaf74e86135c785a1210ec970e78f3"
+          }
+        },
+        {
+          "client_id": "1024975123489-61hhnkcj2dfc574nv8dgno9vu74fam5p.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAdt98qdPAYeAxHsxr9tOADOeqfzphzhhU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1024975123489-61hhnkcj2dfc574nv8dgno9vu74fam5p.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
